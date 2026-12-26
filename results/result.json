@@ -1,0 +1,17 @@
+{
+ "name": "vlmtok_matryoshka",
+ "group": "P4_VLMTOK",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above 0.6 with fewer visual tokens",
+ "metric": "accuracy (colour presence, 200 yes / no questions)",
+ "value": 0.74,
+ "chance": 0.5,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.047,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 17:54",
+ "notes": "Matryoshka Multimodal Models (Cai et al. 2024): authors' M3 weights, CLIP grid average-pooled to 6 x 6 = 36 tokens; visual tokens 576 -> 36 (last layer, mean); unreduced model 0.8000; present 0.610, absent 0.870; parsable replies 200/200; weights mucai/llava-v1.5-7b-m3; peak VRAM 13.2 GiB; seed 777"
+}
